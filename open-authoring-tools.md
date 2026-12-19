@@ -13,7 +13,7 @@ exercises: 20
 ::: objectives
 - Describe collaborative, open authoring tools that can be used to write scholarly articles.
 - Locate templates in Markdown and LaTeX that can be used to write a scholarly article.
-- Understand what tools can convert open document formats to proprietary ones required by scholarly publications.
+- Identify tools that can convert open document formats into the DOCX or PDF files that publishers require.
 :::
 
 In the previous episode you saw how an article moves through the scholarly publishing process, and that most publishers ask for DOCX or PDF files. This episode moves from that process to the tools you use to write the manuscript in the first place. It shows how those tools fit with open science values, and how to still meet a publisher's requirements.
