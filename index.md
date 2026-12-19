@@ -15,6 +15,23 @@ This lesson builds upon work done by the Caltech Library in their Author Carpent
 - Understand and be able to discuss the importance of ensuring all contributions are clearly identified and attributed, and that doing so enhances the accuracy and transparency of authorship.
 - Recognize how transparent practices in authoring and reviewing science contribute to better outcomes and foster a more open and accountable research environment.
 
+## Timing Guide
+
+Teaching and exercise time add up to about 205 minutes. With two 10-minute breaks, plan on about 3 hours 45 minutes, or split the lesson across two sessions.
+
+| Episode | Teaching | Exercises | Running total (no breaks) | Break after |
+|---------|----------|-----------|---------------------------|-------------|
+| The Scholarly Publishing Process | 45 min | 30 min | 75 min | 10 minutes |
+| Open Authoring Tools | 30 min | 20 min | 125 min | 10 minutes |
+| Authorship and Conflict of Interest | 20 min | 20 min | 165 min | none |
+| Open Peer Review | 25 min | 15 min | 205 min | none |
+
+If you are short on time:
+
+- Skip the optional Jargon Busting exercise in the first episode.
+- Assign the CRediT roles table in the third episode as reading before the session.
+- Run one Case Study discussion in the first episode instead of three.
+
 ## Narrative Setup
 
 An open science loving Author is told that their performance review is reliant on publishing in a “peer-reviewed journal”. They just want to work with their coauthors on GitHub so everything is in a repository with version history and capability for others to collaborate. Let’s learn with them about how the scholarly publishing process works and how they can integrate open science values.

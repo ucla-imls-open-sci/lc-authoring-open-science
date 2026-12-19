@@ -227,6 +227,20 @@ After 10 minutes, each group will share 1 thing that they learned and 1 thing th
 ::::: 
 
 
+::::: instructor
+
+Break point: pause for 10 minutes here, before the next episode. If you are short on time, skip the optional Jargon Busting exercise (about 20 minutes).
+
+:::::
+
+::::: callout
+
+## Take a 10-minute break
+
+Stand up, stretch, and refresh before the next episode.
+
+:::::
+
 :::: keypoints
 
 - Institutions, funders, and publishers each set requirements that shape where and how researchers publish.

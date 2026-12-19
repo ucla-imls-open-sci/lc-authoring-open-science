@@ -138,6 +138,20 @@ open source programs like PANDOC to transform your file into one of the required
       1. [https://www.theoj.org/](https://www.theoj.org/)  
       2. https://programminghistorian.org/en/author-guidelines
 
+::: instructor
+
+Break point: pause for 10 minutes here, before the next episode.
+
+:::
+
+::::: callout
+
+## Take a 10-minute break
+
+Stand up, stretch, and refresh before the next episode.
+
+:::::
+
 ::: keypoints
 - Word processors support collaboration but do not easily produce semantic, machine-readable documents. Markdown, RMarkdown, and LaTeX do.
 - Manuscript templates and tutorials exist for Markdown and LaTeX.
