@@ -129,6 +129,7 @@ Conflict of interest (COI) in scholarly communication can be found at many diffe
 for an author, an editor, or a peer reviewer. This guide will focus on COI and authorship. 
 Broadly COI is defined as “any real or perceived influential factor that may influence, bias, 
 or affect the motivations of a researcher, thereby affecting their research’s integrity.” 
+([Cabells, *The Source*, 2024](https://blog.cabells.com/2024/01/10/a-fundamental-guide-on-understanding-conflicts-of-interest-cois-and-when-to-disclose/)) 
 For authors it can take the shape as an outside relationship (financial or otherwise) with an 
 industry sponsor or a close-personal relationship with a peer-reviewer. 
 
