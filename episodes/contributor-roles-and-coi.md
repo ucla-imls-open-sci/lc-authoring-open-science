@@ -13,11 +13,12 @@ exercises: 20
 ::::
 
 ::: questions
-- What does it mean to author a paper? 
-- Are there different roles paper authors take on? 
-- Or is the title “author” reserved only for those who put “pen to paper”? 
-- Does open science take a different view of authorship? 
+- What kinds of contributions go into a research paper?
+- How can CRediT roles describe those contributions?
+- What are real and perceived conflicts of interest, and why should authors disclose them?
 :::: 
+
+In the previous episode, we looked at tools a team can use to write a manuscript. Now we will consider how the team records each person's contribution and discloses relevant interests.
 
 The idea of authorship and who should be listed as an author has changed over time with the 
 open science movement bringing more emphasis to “team science” and a broader definition of 
@@ -42,7 +43,7 @@ transparent and inclusive open science.
 
 ### CRediT - Contributor Roles Taxonomy
 
-In 2015, NISO released the “contributors role taxonomy” also known as CRediT as a way to 
+In 2015, NISO released the Contributor Roles Taxonomy, also known as CRediT, as a way to 
 standardize and make machine readable the terms being used by publishers when capturing 
 authorship roles. These 14 roles are a broad collection of the most common labor that 
 contributes to research and research outputs. 
@@ -110,6 +111,10 @@ If you have published before, describe the roles you have taken in prior publica
 
 :::
 
+::: instructor
+This reflection is optional. Learners may use a group project instead of a publication and do not need to describe a personal dispute. Ask them to connect a described activity to a CRediT role. Use the role descriptions above to discuss their reasoning; a person may have more than one role.
+:::
+
 ## Conflict of Interest
 
 ![](fig/coi-author.png)
@@ -142,6 +147,8 @@ Answers: F, T, T, T
 :::::::
 ::::::::::::::
 
+
+Contribution statements and disclosures help readers understand who did the work and which interests may affect it. Next, we will consider transparency in the review of that work.
 
 ::: keypoints
 - Authorship includes more than writing. Data curation, software, analysis, and other work are contributions too.
