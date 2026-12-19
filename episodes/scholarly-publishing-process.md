@@ -57,9 +57,9 @@ Read through the explanations for each comic and point out how researchers have 
 
 ::::: challenge 
 
-## OPTIONAL Exercise: Jargon Busting
+## OPTIONAL Exercise: Jargon Busting (about 20 minutes)
 
-This exercise is an opportunity to gain a firmer grasp on the concepts around scholarly publishing and open science.
+This exercise is optional. Its time is not counted in the timing guide. It is an opportunity to gain a firmer grasp on the concepts around scholarly publishing and open science.
 
 1. Form groups of four to six and choose a note-taker.
 2. Talk for three minutes (your instructor will be timing you!) on any terms, phrases, or ideas around publishing or open science that you’ve come across and perhaps feel you should know better.
@@ -230,7 +230,7 @@ You have considered where to publish and which policies to check. After the brea
 
 ::::: instructor
 
-Break point: pause for 10 minutes here, before the next episode. If you are short on time, skip the optional Jargon Busting exercise (about 20 minutes).
+Break point: pause for 10 minutes here, before the next episode. The optional Jargon Busting exercise (about 20 minutes) is not counted in the lesson's timing.
 
 :::::
 

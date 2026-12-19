@@ -39,7 +39,7 @@ With the evolution of the Open Science movement in the late 1990s and early 2000
 review was identified as one place science and research could improve and become more 
 transparent. The first adoptions of open review practices were launched in 1999 by 
 Journal of Medical Internet Research. Since that time publishers and journal editors 
-have …making more articles subject to or available for open peer review processes. 
+have been making more articles subject to or available for open peer review processes. 
 More information on the history of Open Peer Review can be found at: 
 Wikipedia, https://doi.org/10.1038/6295, and https://doi.org/10.12688/f1000research.11369.2. 
 
@@ -55,10 +55,15 @@ These reviews and responses become part of the scholarly record, but reviewers m
 be anonymous. This process does not mean that all of the reviewer suggestions are incorporated
 into the article. This method is sometimes called “Published Peer Review History.”
 
-Open Participation - Reviews and comments can be made by readers at any point after 
-publication of an article. Some articles have been reviewed before publication and others 
-might use open commenting as their review process. 
-https://doi.org/10.12688/f1000research.12037.3
+Open Participation - The wider community can contribute to the review process. Reviews 
+and comments can be made by readers, often after publication of an article. Some articles 
+have been reviewed before publication and others might use open commenting as their 
+review process. 
+
+These three are part of a longer list. Ross-Hellauer (2017) describes seven traits of open 
+peer review in [What is open peer review? A systematic review](https://doi.org/10.12688/f1000research.11369.2). 
+Tennant et al. (2017) discuss emerging forms in 
+[A multi-disciplinary perspective on emergent and future innovations in peer review](https://doi.org/10.12688/f1000research.12037.3).
 
 
 
@@ -66,7 +71,7 @@ https://doi.org/10.12688/f1000research.12037.3
 |--------------------|-------------------------------|----------------|
 | **Open Identities** | Reviewers and Authors         | Reviewer names are known to authors or publicly listed. |
 | **Open Reports**    | Reviewers, Authors, Public     | Reports are published with the article, authors may or may not accept all suggestions. |
-| **Open Participation** | Reviewers, authors, the public  | The public can review and annotate articles, post-publication. |
+| **Open Participation** | Reviewers, authors, the public  | The public can contribute to review and annotate articles, often after publication. |
 
 Spectrum of Openness for Peer Review 
 

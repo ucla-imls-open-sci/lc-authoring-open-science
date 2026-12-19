@@ -8,12 +8,12 @@ This lesson builds upon work done by the Caltech Library in their Author Carpent
 
 ## Learning Objectives
 
-- Demonstrate proficiency in describing various tools and platforms for creating, managing, and sharing open research outputs.
-- Articulate the benefits and challenges of open peer review and understand how to integrate these practices in your own reviewing process.
-- Describe how open authoring reshapes conventional research workflows and understand the implications for research productivity, collaboration, and transparency.
-- Distinguish between open authoring and traditional publishing approaches, understanding their respective advantages and limitations in the context of research dissemination.
-- Understand and be able to discuss the importance of ensuring all contributions are clearly identified and attributed, and that doing so enhances the accuracy and transparency of authorship.
-- Recognize how transparent practices in authoring and reviewing science contribute to better outcomes and foster a more open and accountable research environment.
+- Explain how institutional, funder, and publisher requirements affect publication choices.
+- Identify open science practices in a journal's publishing policies.
+- Describe the authoring tools and manuscript-conversion options covered in the lesson.
+- Assign CRediT roles to contributions and explain why relevant interests should be disclosed.
+- Distinguish open identities, open reports, and open participation in peer review.
+- Discuss benefits, risks, and safeguards for equitable peer review.
 
 ## Timing Guide
 
@@ -26,15 +26,21 @@ Teaching and exercise time add up to about 210 minutes. With two 10-minute break
 | Authorship and Conflict of Interest | 20 min | 20 min | 170 min | none |
 | Open Peer Review | 25 min | 15 min | 210 min | none |
 
+The times above do not include the optional Jargon Busting exercise in the first episode, which adds about 20 minutes.
+
 If you are short on time:
 
-- Skip the optional Jargon Busting exercise in the first episode.
 - Assign the CRediT roles table in the third episode as reading before the session.
 - Run one Case Study discussion in the first episode instead of three.
 
-## Narrative Setup
+## Lesson Route
 
-An open science loving Author is told that their performance review is reliant on publishing in a “peer-reviewed journal”. They just want to work with their coauthors on GitHub so everything is in a repository with version history and capability for others to collaborate. Let’s learn with them about how the scholarly publishing process works and how they can integrate open science values.
+The lesson follows one article from idea to review:
+
+1. **The Scholarly Publishing Process:** how publication works, and how institutions, funders, and publishers shape where you publish.
+2. **Open Authoring Tools:** how to write a manuscript with open tools and still meet a publisher's requirements.
+3. **Authorship and Conflict of Interest:** how to credit each contributor and disclose relevant interests.
+4. **Open Peer Review:** how open review works, and who it affects.
 
 ::::::::::: prerequisites
 ## Prerequisites

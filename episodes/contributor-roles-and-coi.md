@@ -41,9 +41,9 @@ questions. None of these roles are necessarily new, and in fact many publishers 
 of capturing this work for many years,  but they have taken on greater importance in the era of 
 transparent and inclusive open science. 
 
-### CRediT - Contributor Roles Taxonomy
+### CRediT - Contributor Role Taxonomy
 
-In 2015, NISO released the Contributor Roles Taxonomy, also known as CRediT, as a way to 
+The Contributor Role Taxonomy, known as CRediT, has been in widespread use since 2015 and was approved as an ANSI/NISO standard in 2022. It is a way to 
 standardize and make machine readable the terms being used by publishers when capturing 
 authorship roles. These 14 roles are a broad collection of the most common labor that 
 contributes to research and research outputs. 
@@ -76,7 +76,7 @@ define authorship for their journals. Typically a journal’s instructions to au
 
 A small team writes an article called "How Communities Reuse a Public Library Dataset." Read what each person did:
 
-- **Amara** (faculty lead) came up with the research questions, wrote the grant proposal that funded the work, and supervised the team.
+- **Amara** (faculty lead) came up with the research questions, wrote the grant proposal that funded the work, coordinated the team's meetings and deadlines, and supervised the team.
 - **Luis** (graduate student) ran the interviews and surveys with library patrons.
 - **Priya** (data librarian) cleaned the survey data, documented it, and deposited it in a repository.
 - **Tomás** (research software engineer) wrote the R scripts for the analysis and made the figures.
@@ -84,7 +84,7 @@ A small team writes an article called "How Communities Reuse a Public Library Da
 - **Dr. Okafor** (colleague in another department) lent the team a transcription software license and a computer. They read the draft once and did not comment.
 - **Sam** (librarian at another institution) answered one question about citation formats.
 
-Work in pairs. Assign each person one or more of the 14 CRediT roles. Then decide who should be listed as an author, and who should be thanked in the acknowledgments.
+Work in pairs. Assign each person one or more of the 14 CRediT roles. Then list what else you would need to know before deciding who should be listed as an author. A journal's authorship criteria, such as the [ICMJE recommendations](https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html), decide that question.
 
 ::::: solution
 
@@ -97,7 +97,13 @@ Answers will vary. A reasonable set:
 - Jess: Writing – original draft, Writing – review & editing
 - Dr. Okafor: Resources
 
-Amara, Luis, Priya, Tomás, and Jess made substantial contributions to the work and are strong candidates for authorship. Dr. Okafor and Sam are better suited to the acknowledgments. Whether Dr. Okafor's "Resources" role is enough for authorship is a fair point to debate: check the journal's authorship guidelines. Use the debate to show that CRediT records what people did, and that the journal's rules decide who is an author.
+The roles do not decide who is an author. To decide, you would need:
+
+- The journal's authorship criteria, for example the ICMJE recommendations linked above.
+- Whether each person reviewed and approved the final version, and accepts responsibility for the work.
+- What Dr. Okafor did beyond lending equipment, and whether the read-through counts as a substantive review.
+
+Roles such as Investigation, Data curation, and Software describe substantial work. Lending equipment or answering one question is the kind of help that is often thanked in the acknowledgments instead, but check the journal's criteria. Use the discussion to show that CRediT records what people did, and that the journal's rules decide who is an author.
 
 :::::
 

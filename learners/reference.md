@@ -10,7 +10,7 @@ An instructional initiative by Caltech Library focused on integrating open scien
 **BibTeX**  
 A reference management format used with LaTeX documents for citing and formatting bibliographies.
 
-**CRediT (Contributor Roles Taxonomy)**  
+**CRediT (Contributor Role Taxonomy)**  
 A standardized taxonomy that defines 14 contributor roles (e.g., Conceptualization, Data Curation, Writing – Original Draft) to improve transparency in author contributions.
 
 **Conflict of Interest (COI)**  
