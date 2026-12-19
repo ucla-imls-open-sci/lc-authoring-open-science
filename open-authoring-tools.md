@@ -49,7 +49,9 @@ For semantic authoring, consider *What-You-See-Is-What-You-Mean* (WYSIWYM) forma
 What’s different? Plain text editor with semantic commands for visuals.
 
 You can use any text editor to create a markdown file, change the extension from .txt to .md. 
-hackmd.io However, there is a new syntax you have to learn to do things like creating headings, 
+You can also try an online editor such as [hackmd.io](https://hackmd.io).
+
+However, there is a new syntax you have to learn to do things like creating headings, 
 links, bold, italic, lists, etc. It’s easier to learn those things using a tutorial or an online web editor.
 
 Let’s try the 10 minute Commonmark tutorial together:
@@ -86,7 +88,7 @@ keeping your project files together. Tutorials on using RMarkdown are available 
 
 - [RMarkdown in Data Carpentry](https://datacarpentry.org/r-socialsci/instructor/06-rmarkdown.html)
 
-And researchers have a tutorial on how to produce a msncuript for submission to Journal of Mass Spectrometry & Advances in the Clinical Lab (JMSACL)
+And researchers have a tutorial on how to produce a manuscript for submission to Journal of Mass Spectrometry & Advances in the Clinical Lab (JMSACL)
 
 - [Reproducible submission to JMSACL](https://github.com/drdanholmes/jmsacl_reproducible_research)
 
