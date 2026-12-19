@@ -117,7 +117,7 @@ This reflection is optional. Learners may use a group project instead of a publi
 
 ## Conflict of Interest
 
-![](fig/coi-author.png)
+![](fig/coi-author.png){alt='Three-panel comic. A researcher at a laptop proposes the paper title "Check out this cool microbe we found." A colleague asks whether science is supposed to be about forming a hypothesis and then testing it. The researcher says "Oh. Yeah, I guess," and changes the title to "Is our lab really good at finding cool microbes? Some preliminary data."'}
 
 Conflict of interest (COI) in scholarly communication can be found at many different levels; 
 for an author, an editor, or a peer reviewer. This guide will focus on COI and authorship. 

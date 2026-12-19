@@ -70,7 +70,7 @@ https://doi.org/10.12688/f1000research.12037.3
 
 Spectrum of Openness for Peer Review 
 
-![](fig/closed-to-open.png)
+![](fig/closed-to-open.png){alt='A scale from closed on the left to open on the right with four steps: double blind reviews; authors known to reviewers; authors and reviewers known to each other; reviewers names published with articles.'}
 
 ::: challenge
 
@@ -82,7 +82,7 @@ Read the following statements and determine whether they are True (T) or False (
 
 ::: solution
 
-1. True — Peer review has always occurred on a spectrum from closed to open. Most journals use a closed process (e.g., anonymous reviewers). Some use double-blind review, while others reveal the identities of reviewers and/or publish their review reports.
+1. True — Peer review practices range from closed to open. A closed process uses anonymous reviewers. Some journals use double-blind review, while others reveal the identities of reviewers and/or publish their review reports.
 1. False — Open participation allows members of the public to comment on published articles, but it does not imply that no pre-publication peer review has occurred.
 1. True — Open reports make peer review content and author responses public, but authors are not required to adopt every suggestion made by reviewers.
 

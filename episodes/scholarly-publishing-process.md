@@ -33,7 +33,7 @@ That usually depends on the point of view of three groups (1) research/academic 
 Fortunately, there is always a great xkcd comic for everything, and even better contextual information on the explain xkcd wiki. 
 
 :::: discussion
-Let’s look at the below comics and the explanations together and then discuss.
+Let’s look at the below comics and the explanations together and then discuss. The second comic mentions arXiv, a free online archive where researchers post preprints, which are versions of a paper shared before peer review.
 ::::
 
 ![Comic showing the growth of scientific publications over time and how much of it is open access.  
@@ -83,7 +83,7 @@ Ask learners to signal when they have finished each case study. In person, they 
 
 Dr. Jay received funding from the **National Beneficiary Advancement Agency (NBA)** for their project. 
 Dr. Jay’s employer, **Pinehurst Hall Institute (PHI)**, grants promotions based on the number of 
-articles in “top tier” journals (with an impact factor >10).
+articles in “top tier” journals (with an impact factor >10). The impact factor is a measure of how often a journal's articles are cited, on average.
 
 The NBA requires all articles resulting from funding to be:
 
@@ -196,7 +196,7 @@ While some journals still operate under the ‘traditional’ model, many are mo
 
 ::::: solution
 1. F, must check journal’s preprint policy
-1. F, JIFs were originally meant to help libraries decide what journals to purchase, not where authors should publish
+1. F, an impact factor does not show whether a journal fits your funder, your institution, and your open science needs. Check those first.
 1. F, always check the journal’s policies and processes before submitting
 1. T, don’t rely on one source, check them all!
 1. F, Not all, some!
