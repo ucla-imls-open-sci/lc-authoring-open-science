@@ -187,9 +187,9 @@ Based on your own background (e.g., gender, seniority, race), how might open rev
 
 ::: keypoints
 
-- Peer review in its current form can support oppressive systems and policies. 
-- Open review comes in different flavors which vary in their openness.
-- These open reviews can both support inclusive science and hinder it if not implemented in a respectful and responsible way. 
-- Many of the hindrances to open review are cultural and can be changed over time just as Open Science generally is changing cultural norms in science.
+- Open peer review takes three forms: open identities, open reports, and open participation. Review practice sits on a spectrum from closed to open.
+- Open review can give reviewers credit for unpaid work and make review more collegial and more inclusive.
+- Common objections are fewer review acceptances, power dynamics, and loss of anonymity. Clear editorial guidelines and optional signing respond to them.
+- Aim for equitable review: as open as possible, as closed as necessary to protect the people involved.
 
 :::

@@ -69,19 +69,44 @@ CRediT is not the only way to define authorship at a role level. Other definitio
 define authorship for their journals. Typically a journal’s instructions to authors will cover authorship guidelines. 
 
 
-::: challenge
-
-## Self-Reflection on Past Roles
-
-Describe the roles you have taken in prior publications. Can you map them to CRediT roles? Were there times you should have received authorship credit but did not? 
-
-:::
-
-::: challenge
+:::::: challenge
 
 ## Role Assignment Case Study
 
-Given a fictional research team and their contributions (provided by instructor), assign each team member one or more CRediT roles. Discuss whether they should be listed as authors.
+A small team writes an article called "How Communities Reuse a Public Library Dataset." Read what each person did:
+
+- **Amara** (faculty lead) came up with the research questions, wrote the grant proposal that funded the work, and supervised the team.
+- **Luis** (graduate student) ran the interviews and surveys with library patrons.
+- **Priya** (data librarian) cleaned the survey data, documented it, and deposited it in a repository.
+- **Tomás** (research software engineer) wrote the R scripts for the analysis and made the figures.
+- **Jess** (graduate student) wrote the first draft and revised it after reviewer comments.
+- **Dr. Okafor** (colleague in another department) lent the team a transcription software license and a computer. They read the draft once and did not comment.
+- **Sam** (librarian at another institution) answered one question about citation formats.
+
+Work in pairs. Assign each person one or more of the 14 CRediT roles. Then decide who should be listed as an author, and who should be thanked in the acknowledgments.
+
+::::: solution
+
+Answers will vary. A reasonable set:
+
+- Amara: Conceptualization, Funding acquisition, Supervision, Project administration
+- Luis: Investigation
+- Priya: Data curation
+- Tomás: Software, Formal analysis, Visualization
+- Jess: Writing – original draft, Writing – review & editing
+- Dr. Okafor: Resources
+
+Amara, Luis, Priya, Tomás, and Jess made substantial contributions to the work and are strong candidates for authorship. Dr. Okafor and Sam are better suited to the acknowledgments. Whether Dr. Okafor's "Resources" role is enough for authorship is a fair point to debate: check the journal's authorship guidelines. Use the debate to show that CRediT records what people did, and that the journal's rules decide who is an author.
+
+:::::
+
+::::::
+
+::: challenge
+
+## Optional: Reflect on Your Own Past Roles
+
+If you have published before, describe the roles you have taken in prior publications. Can you map them to CRediT roles? Were there times you should have received authorship credit but did not? If you have not published yet, think of a group project and map the roles there instead.
 
 :::
 
@@ -119,8 +144,8 @@ Answers: F, T, T, T
 
 
 ::: keypoints
-- Authorship in open science includes more than writing; it encompasses many research roles.
-- The CRediT taxonomy provides a transparent way to attribute contributions.
-- Conflicts of interest can bias research and must be disclosed to maintain trust.
-- Open science encourages structured authorship and transparency in conflicts.
+- Authorship includes more than writing. Data curation, software, analysis, and other work are contributions too.
+- CRediT defines 14 contributor roles. You can assign them to each person on a project, and one person can hold several.
+- Journals set their own authorship rules, so check the journal's instructions to authors.
+- A conflict of interest can be real or perceived, financial or personal. Transparent disclosure is the main way to protect research integrity.
 :::
