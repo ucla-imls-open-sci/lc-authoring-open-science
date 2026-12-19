@@ -28,12 +28,12 @@ Researchers in all disciplines are often told to “publish or perish”, meanin
 articles about their research and get them printed in acceptable publications or risk losing out on opportunities. 
 If you think this instruction to “publish” is vague, then you’re on the right track. 
 What does it mean to publish or be published? What is an “acceptable” publication? 
-That usually depends on the POV of three groups (1) research/academic institutions (2) funders (3) publishers. 
+That usually depends on the point of view of three groups (1) research/academic institutions (2) funders (3) publishers. 
 
-Fortunately, there is always a great xckd comic for everything, and even better contextual information on the explain xkcd wiki. 
+Fortunately, there is always a great xkcd comic for everything, and even better contextual information on the explain xkcd wiki. 
 
 :::: discussion
-Let’s look at the below comics and the explanations together and then discuss.
+Let’s look at the below comics and the explanations together and then discuss. The second comic mentions arXiv, a free online archive where researchers post preprints, which are versions of a paper shared before peer review.
 ::::
 
 ![Comic showing the growth of scientific publications over time and how much of it is open access.  
@@ -57,9 +57,9 @@ Read through the explanations for each comic and point out how researchers have 
 
 ::::: challenge 
 
-## OPTIONAL Exercise: Jargon Busting
+## OPTIONAL Exercise: Jargon Busting (about 20 minutes)
 
-This exercise is an opportunity to gain a firmer grasp on the concepts around scholarly publishing and open science.
+This exercise is optional. Its time is not counted in the timing guide. It is an opportunity to gain a firmer grasp on the concepts around scholarly publishing and open science.
 
 1. Form groups of four to six and choose a note-taker.
 2. Talk for three minutes (your instructor will be timing you!) on any terms, phrases, or ideas around publishing or open science that you’ve come across and perhaps feel you should know better.
@@ -75,7 +75,7 @@ This exercise is an opportunity to gain a firmer grasp on the concepts around sc
 
 :::::: instructor
 
-Have learners put up a sticky note when they’re done reading each case study
+Ask learners to signal when they have finished each case study. In person, they can raise a sticky note. Online, they can use a chat message or reaction.
 
 ::::::::::
 
@@ -83,7 +83,7 @@ Have learners put up a sticky note when they’re done reading each case study
 
 Dr. Jay received funding from the **National Beneficiary Advancement Agency (NBA)** for their project. 
 Dr. Jay’s employer, **Pinehurst Hall Institute (PHI)**, grants promotions based on the number of 
-articles in “top tier” journals (with an impact factor >10).
+articles in “top tier” journals (with an impact factor >10). The impact factor is a measure of how often a journal's articles are cited, on average.
 
 The NBA requires all articles resulting from funding to be:
 
@@ -93,7 +93,7 @@ The NBA requires all articles resulting from funding to be:
 Dr. Jay found *The Journal of Hoops and Performance (Hoops)*, published by **CourtVision Press**, 
 which meets PHI’s standards and is listed in the NBA’s catalog.
 
-Upon submission, Dr. Jay discovers that *Hoops* is a **hybrid journal**that publishes some 
+Upon submission, Dr. Jay discovers that *Hoops* is a **hybrid journal** that publishes some 
 articles behind a subscription paywall, and others are made public or ‘open access’ if authors pay $3,050.
 
 Dr. Jay has no more funding from the NBA or PHI, so opts to publish the article in the non-open access portion of *Hoops*.
@@ -158,8 +158,7 @@ And third, check the editorial and access policies for the journal you want to s
 to work together to successfully publish your article.
 
 If there are no external requirements for where to publish, it’s important to understand how a journal or its 
-publisher values open access and open science. For example, if a journal does not have a policy on making publishable 
-data available with the manuscript. Choosing a publication based on impact factors or citation data is not getting 
+publisher values open access and open science. For example, check whether the journal has a policy on making the data supporting an article available alongside the manuscript. Choosing a publication based on impact factors or citation data is not getting 
 the full picture. Journal impact factors were originally designed to help libraries purchase journals, and have 
 subsequently been used to choose where to publish and to evaluate individual researcher’s impact on their profession:
 https://jamanetwork.com/journals/jama/article-abstract/202114 
@@ -189,7 +188,7 @@ While some journals still operate under the ‘traditional’ model, many are mo
 
 ## Exercise: Quiz – Traditional vs. Open Science Publishing
 
-1. T/F: Authors can post their article online before submitting to a peer-reviewed journal 
+1. T/F: Authors can always post their article online before submission without checking the journal's preprint policy 
 1. T/F: Authors should choose where to publish their articles based on Journal Impact Factors
 1. T/F: Authors should submit articles by emailing the editorial board 
 1. T/F: Authors should consult colleagues, library staff, and other available resources when choosing where to publish their article 
@@ -197,7 +196,7 @@ While some journals still operate under the ‘traditional’ model, many are mo
 
 ::::: solution
 1. F, must check journal’s preprint policy
-1. F, JIFs were originally meant to help libraries decide what journals to purchase, not where authors should publish
+1. F, an impact factor does not show whether a journal fits your funder, your institution, and your open science needs. Check those first.
 1. F, always check the journal’s policies and processes before submitting
 1. T, don’t rely on one source, check them all!
 1. F, Not all, some!
@@ -208,13 +207,13 @@ While some journals still operate under the ‘traditional’ model, many are mo
 
 ## Evaluate Journals for Open Science Processes
 
-Form 3 groups and decide who will be the notetaker and who will share with the larger group. Each group is assigned 1 journal to review:
+Work individually, in pairs, or in groups. Decide who will take notes and who will report back. Your instructor will assign one of the following journals to each person, pair, or group:
 
 - Code4lib Journal: https://journal.code4lib.org/process-and-structure
 - Practical Academic Librarianship: https://pal-ojs-tamu.tdl.org/pal/index
 - International Journal on Digital Libraries: https://link.springer.com/journal/799/how-to-publish-with-us
 
-Take 10 minutes and at the websites for these three journals and note how they integrate open science into 
+Take 10 minutes to review your assigned journal's website and note how it integrates open science into 
 their editorial and publishing processes. Use the below list to guide your notes:
 
 1. How are articles made available to readers?
@@ -224,12 +223,14 @@ their editorial and publishing processes. Use the below list to guide your notes
 
 After 10 minutes, each group will share 1 thing that they learned and 1 thing that was difficult.
 
+You have considered where to publish and which policies to check. After the break, we will look at tools for writing a manuscript and preparing the files a publisher requests.
+
 ::::: 
 
 
 ::::: instructor
 
-Break point: pause for 10 minutes here, before the next episode. If you are short on time, skip the optional Jargon Busting exercise (about 20 minutes).
+Break point: pause for 10 minutes here, before the next episode. The optional Jargon Busting exercise (about 20 minutes) is not counted in the lesson's timing.
 
 :::::
 

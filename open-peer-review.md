@@ -16,11 +16,13 @@ exercises: 15
 ::: objectives
 
 
-- Distinguish the three forms of open peer review: open identities, open reports, and open participation.
+- Distinguish the three features of open peer review covered here: open identities, open reports, and open participation.
 - Explain the benefits of OPR over traditional peer review.
 - Construct an argument for OPR when faced with common objections.
 
 :::
+
+The previous episode considered contribution credit and conflicts of interest in authorship. This episode turns to transparency in peer review: who reviews a manuscript, what becomes public, and how those choices affect the people involved.
 
 Open Peer Review (OPR) or open review is one way the Open Science principles of transparency, 
 collegiality and inclusivity have been made real. In OPR reviewers name, and/or their reports
@@ -37,7 +39,7 @@ With the evolution of the Open Science movement in the late 1990s and early 2000
 review was identified as one place science and research could improve and become more 
 transparent. The first adoptions of open review practices were launched in 1999 by 
 Journal of Medical Internet Research. Since that time publishers and journal editors 
-have …making more articles subject to or available for open peer review processes. 
+have been making more articles subject to or available for open peer review processes. 
 More information on the history of Open Peer Review can be found at: 
 Wikipedia, https://doi.org/10.1038/6295, and https://doi.org/10.12688/f1000research.11369.2. 
 
@@ -53,10 +55,15 @@ These reviews and responses become part of the scholarly record, but reviewers m
 be anonymous. This process does not mean that all of the reviewer suggestions are incorporated
 into the article. This method is sometimes called “Published Peer Review History.”
 
-Open Participation - Reviews and comments can be made by readers at any point after 
-publication of an article. Some articles have been reviewed before publication and others 
-might use open commenting as their review process. 
-https://doi.org/10.12688/f1000research.12037.3
+Open Participation - The wider community can contribute to the review process. Reviews 
+and comments can be made by readers, often after publication of an article. Some articles 
+have been reviewed before publication and others might use open commenting as their 
+review process. 
+
+These three are part of a longer list. Ross-Hellauer (2017) describes seven traits of open 
+peer review in [What is open peer review? A systematic review](https://doi.org/10.12688/f1000research.11369.2). 
+Tennant et al. (2017) discuss emerging forms in 
+[A multi-disciplinary perspective on emergent and future innovations in peer review](https://doi.org/10.12688/f1000research.12037.3).
 
 
 
@@ -64,23 +71,23 @@ https://doi.org/10.12688/f1000research.12037.3
 |--------------------|-------------------------------|----------------|
 | **Open Identities** | Reviewers and Authors         | Reviewer names are known to authors or publicly listed. |
 | **Open Reports**    | Reviewers, Authors, Public     | Reports are published with the article, authors may or may not accept all suggestions. |
-| **Open Participation** | Reviewers, authors, the public  | The public can review and annotate articles, post-publication. |
+| **Open Participation** | Reviewers, authors, the public  | The public can contribute to review and annotate articles, often after publication. |
 
 Spectrum of Openness for Peer Review 
 
-![](fig/closed-to-open.png)
+![](fig/closed-to-open.png){alt='A scale from closed on the left to open on the right with four steps: double blind reviews; authors known to reviewers; authors and reviewers known to each other; reviewers names published with articles.'}
 
 ::: challenge
 
 Read the following statements and determine whether they are True (T) or False (F). Briefly explain your reasoning.
 
 1. Current peer review practices can be open or closed on a spectrum.
-1. Open participation means that peer review occurs after publication.
+1. Open participation means that peer review occurs only after publication.
 1. An open report can include suggestions that the authors did not take.
 
 ::: solution
 
-1. True — Peer review has always occurred on a spectrum from closed to open. Most journals use a closed process (e.g., anonymous reviewers). Some use double-blind review, while others reveal the identities of reviewers and/or publish their review reports.
+1. True — Peer review practices range from closed to open. A closed process uses anonymous reviewers. Some journals use double-blind review, while others reveal the identities of reviewers and/or publish their review reports.
 1. False — Open participation allows members of the public to comment on published articles, but it does not imply that no pre-publication peer review has occurred.
 1. True — Open reports make peer review content and author responses public, but authors are not required to adopt every suggestion made by reviewers.
 
@@ -104,8 +111,8 @@ newer members of a discipline might not have a broad enough network to be asked 
 review for a given journal. A signed comment left on an article would be one way to gain 
 experience with reviewing while still new to a discipline. These public comments as reviews 
 also give people who are in orthogonal or even separate disciplines the ability to comment 
-and perhaps make the case for interdisciplinary studies and work in the future. While taking 
-the original discipline’s methods and traditions is imperative, opening up the review to 
+and perhaps make the case for interdisciplinary studies and work in the future. While taking account of
+the original discipline's methods and traditions is imperative, opening up the review to 
 different perspectives can bring a fresh take on a subject and ways to understand a research 
 question. 
 
@@ -181,13 +188,23 @@ improvement.
 
 ## Challenge: Positionality Reflection
 
-Based on your own background (e.g., gender, seniority, race), how might open review benefit or hinder your ability to publish? Reflect privately or share with a partner.
+Imagine an early-career researcher reviewing work by a senior researcher in their field. A critic says: "Signed reviews make reviewers less candid."
 
+1. Name one benefit and one risk of open review for the early-career researcher.
+2. Which of the three features (open identities, open reports, open participation) creates each one?
+3. Respond to the critic. Use one safeguard from this episode, and say what the critic's concern still gets right.
+
+You may reflect privately or share with a partner. You do not need to disclose personal information.
+
+:::
+
+::: instructor
+Do not ask learners to disclose personal characteristics or experiences. Accept discussion of the hypothetical researcher. Look for a benefit and a risk tied to a named feature, and a response to the critic that uses a safeguard from this episode, such as optional signing, clear editorial guidelines, or equitable review. A good answer also admits what the critic's concern gets right: signing can reduce candor when power differs. Learners may reach different conclusions if they explain their reasoning.
 :::
 
 ::: keypoints
 
-- Open peer review takes three forms: open identities, open reports, and open participation. Review practice sits on a spectrum from closed to open.
+- Open identities, open reports, and open participation are three features of open peer review covered in this episode. Review practice sits on a spectrum from closed to open.
 - Open review can give reviewers credit for unpaid work and make review more collegial and more inclusive.
 - Common objections are fewer review acceptances, power dynamics, and loss of anonymity. Clear editorial guidelines and optional signing respond to them.
 - Aim for equitable review: as open as possible, as closed as necessary to protect the people involved.
