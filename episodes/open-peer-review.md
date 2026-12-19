@@ -16,7 +16,7 @@ exercises: 15
 ::: objectives
 
 
-- Understand the open peer review (OPR) process.
+- Distinguish the three forms of open peer review: open identities, open reports, and open participation.
 - Explain the benefits of OPR over traditional peer review.
 - Construct an argument for OPR when faced with common objections.
 
