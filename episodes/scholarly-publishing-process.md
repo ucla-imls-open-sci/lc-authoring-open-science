@@ -185,8 +185,6 @@ Understanding the difference between traditional and open science publishing is 
 While some journals still operate under the ‘traditional’ model, many are moving to open access or ‘hybrid’ states where researchers get to choose. It’s important for researchers to collaborate early and often on how their work will be made available. 
 
 
-> ![Placeholder for publication workflow diagrams](path/to/image.png)
-
 ::::: challenge
 
 ## Exercise: Quiz – Traditional vs. Open Science Publishing

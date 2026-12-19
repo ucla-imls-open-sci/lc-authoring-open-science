@@ -24,7 +24,6 @@ An open science loving Author is told that their performance review is reliant o
 
 - Experience using internet browsers
 - Basic understanding of the scholarly publishing workflow
-- 
 :::::::::::::::::::::
 
 

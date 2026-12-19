@@ -16,10 +16,7 @@ exercises: 20
 - Understand what tools can convert open document formats to proprietary ones required by scholarly publications.
 :::
 
-There are many collaborative authoring tools available today; DOC, DOCX, and PDF are the file formats most requested by scholarly publishers. The trouble with these formats is that they are not open source. So how do we work within the confines of the scholarly publishing landscape while still adhering to our open science values? By finding other ways to author manuscripts, of course! 
-https://alternativeto.net/
-
-By finding other ways to author manuscripts, of course! <https://alternativeto.net/>
+There are many collaborative authoring tools available today; DOC, DOCX, and PDF are the file formats most requested by scholarly publishers. The trouble with these formats is that they are not open source. So how do we work within the confines of the scholarly publishing landscape while still adhering to our open science values? By finding other ways to author manuscripts, of course! You can browse alternatives at <https://alternativeto.net/>.
 
 ## Alternative authoring tools
 
