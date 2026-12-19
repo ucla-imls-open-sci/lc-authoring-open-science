@@ -185,8 +185,6 @@ Understanding the difference between traditional and open science publishing is 
 While some journals still operate under the ‘traditional’ model, many are moving to open access or ‘hybrid’ states where researchers get to choose. It’s important for researchers to collaborate early and often on how their work will be made available. 
 
 
-> ![Placeholder for publication workflow diagrams](path/to/image.png)
-
 ::::: challenge
 
 ## Exercise: Quiz – Traditional vs. Open Science Publishing
@@ -229,10 +227,26 @@ After 10 minutes, each group will share 1 thing that they learned and 1 thing th
 ::::: 
 
 
+::::: instructor
+
+Break point: pause for 10 minutes here, before the next episode. If you are short on time, skip the optional Jargon Busting exercise (about 20 minutes).
+
+:::::
+
+::::: callout
+
+## Take a 10-minute break
+
+Stand up, stretch, and refresh before the next episode.
+
+:::::
+
 :::: keypoints
 
-- Understand the institutional, funder, and publisher influences on publishing choices
-- Assess publication venues critically for openness and accessibility
-- Open science values can be embedded in authoring, publishing, and reviewing choices
+- Institutions, funders, and publishers each set requirements that shape where and how researchers publish.
+- A traditional workflow moves from peer review to edits to publication. An open science workflow adds preprints, community feedback, and open peer review.
+- Before you submit, check that the journal is credible, check your funder's and institution's requirements, and read the journal's editorial and access policies.
+- A journal's policies on access, fees, peer review, and links to other research outputs show how far it has adopted open science processes.
+- Agree early with your co-authors on how your work will be made available.
 
 :::::
