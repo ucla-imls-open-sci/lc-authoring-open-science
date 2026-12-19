@@ -123,7 +123,7 @@
     <a id="search-button-nav" class="btn btn-primary" href="../instructor/aio.html" role="button" aria-label="Search the All In One page">Search the All In One page</a>
   </div><!--/div.container-fluid -->
 </nav><aside class="col-md-12 lesson-progress"><div class="progress library">
-    <div class="progress-bar library" role="progressbar" style="width: 37%" aria-valuenow="37" aria-valuemin="0" aria-valuemax="100" aria-label="Lesson Progress">37%</div>
+    <div class="progress-bar library" role="progressbar" style="width: 36%" aria-valuenow="36" aria-valuemin="0" aria-valuemax="100" aria-label="Lesson Progress">36%</div>
   </div>
 </aside><div class="container">
       <div class="row">
@@ -228,7 +228,7 @@
     <div id="flush-collapsecurrent" class="accordion-collapse collapse show" data-bs-parent="#accordionFlushcurrent">
       <div class="accordion-body">
         <ul><li><a href="#alternative-authoring-tools">Alternative authoring tools</a></li>
-<li><a href="#wysiwym-tools">WYSIWYM Tools</a></li>
+<li><a href="#wysiwym-authoring-approaches">WYSIWYM authoring approaches</a></li>
 <li><a href="#how-to-meet-submission-requirements">How to meet submission requirements</a></li>
         </ul></div><!--/div.accordion-body-->
     </div><!--/div.accordion-collapse-->
@@ -332,7 +332,7 @@
 
 
 
-        <p>Estimated time: <i aria-hidden="true" data-feather="clock"></i> 50 minutes</p>
+        <p>Estimated time: <i aria-hidden="true" data-feather="clock"></i> 55 minutes</p>
 
         <div class="text-end">
           <button role="button" aria-pressed="false" tabindex="0" id="expand-code" class="pull-right" data-expand="Expand All Solutions " data-collapse="Collapse All Solutions "> Expand All Solutions <i aria-hidden="true" data-feather="plus"></i></button>
@@ -349,8 +349,8 @@
 <h3 class="card-title">Questions</h3>
 <ul><li>What open authoring tools are available for writing scholarly
 articles?</li>
-<li>How can I create manuscripts using Markdown, LaTeX, or
-RMarkdown?</li>
+<li>What are Markdown, LaTeX, and R Markdown used for in manuscript
+authoring?</li>
 <li>How can open documents be converted to publisher-required formats
 like DOCX or PDF?</li>
 </ul></div>
@@ -372,18 +372,18 @@ or PDF files that publishers require.</li>
 </div>
 </div>
 <p>In the previous episode you saw how an article moves through the
-scholarly publishing process, and that most publishers ask for DOCX or
-PDF files. This episode moves from that process to the tools you use to
-write the manuscript in the first place. It shows how those tools fit
+scholarly publishing process and why you need to check a publisher’s
+requirements. This episode moves from that process to the tools you use
+to write the manuscript in the first place. It shows how those tools fit
 with open science values, and how to still meet a publisher’s
 requirements.</p>
-<p>There are many collaborative authoring tools available today; DOC,
-DOCX, and PDF are the file formats most requested by scholarly
-publishers. The trouble with these formats is that they are not open
-source. So how do we work within the confines of the scholarly
-publishing landscape while still adhering to our open science values? By
-finding other ways to author manuscripts, of course! You can browse
-alternatives at <a href="https://alternativeto.net/" class="external-link uri">https://alternativeto.net/</a>.</p>
+<p>There are many collaborative authoring tools available today. A
+publisher may request a manuscript in DOC, DOCX, or PDF format. The
+software you use to write a manuscript, the format you submit, and the
+access readers have to the published article are separate choices. So
+how do we work within the confines of the scholarly publishing landscape
+while still adhering to our open science values? By considering how we
+author manuscripts, of course! You can browse alternatives at <a href="https://alternativeto.net/" class="external-link uri">https://alternativeto.net/</a>.</p>
 <div id="what-does-open-source-mean" class="callout">
 <div class="callout-square">
 <i class="callout-icon" data-feather="bell"></i>
@@ -420,28 +420,25 @@ comparison with Microsoft Office</a>
 regularly updated.</li>
 </ul><p>Most journals have manuscript templates in DOCX format, which can be
 opened using these programs.</p>
-<p>These programs allow you to collaborate, show version history, and
-publish documents easily. However, these programs do not easily create
-semantic, machine-readable documents. To produce manuscripts,
-documentation, or other narrative research outputs that can be Findable,
-accessible, interoperable, and reproducible it may be time to transition
-to a <em>what-you-see-is-what-you-mean</em> (WYSIWYM) document editor.
-That is, a document editor that focuses on the structure rather than the
-format.</p>
+<p>When choosing an editor, check how it supports collaboration, version
+history, and the file formats you need. Another approach is
+<em>what-you-see-is-what-you-mean</em> (WYSIWYM) authoring, which
+focuses on the document’s structure rather than its visual appearance.
+We will look at Markdown, R Markdown, and LaTeX as examples.</p>
 </div>
-</section><section><h2 class="section-heading" id="wysiwym-tools">WYSIWYM Tools<a class="anchor" aria-label="anchor" href="#wysiwym-tools"></a></h2>
-<hr class="half-width"><p>For semantic authoring, consider
-<em>What-You-See-Is-What-You-Mean</em> (WYSIWYM) formats such as:</p>
+</section><section><h2 class="section-heading" id="wysiwym-authoring-approaches">WYSIWYM authoring approaches<a class="anchor" aria-label="anchor" href="#wysiwym-authoring-approaches"></a></h2>
+<hr class="half-width"><p>The following authoring approaches use plain text to describe a
+document’s structure:</p>
 <div class="section level3">
 <h3 id="markdown">Markdown<a class="anchor" aria-label="anchor" href="#markdown"></a></h3>
-<p>What’s different? Plain text editor with semantic commands for
-visuals.</p>
-<p>You can use any text editor to create a markdown file, change the
+<p>Markdown is a plain-text format that uses syntax for elements such as
+headings, links, and lists. You write it in a text editor.</p>
+<p>You can use any text editor to create a Markdown file, change the
 extension from .txt to .md. You can also try an online editor such as <a href="https://hackmd.io" class="external-link">hackmd.io</a>.</p>
 <p>However, there is a new syntax you have to learn to do things like
 creating headings, links, bold, italic, lists, etc. It’s easier to learn
 those things using a tutorial or an online web editor.</p>
-<p>Let’s try the 10 minute Commonmark tutorial together:</p>
+<p>Let’s try the 10 minute CommonMark tutorial together:</p>
 <div id="getting-started-with-markdown" class="callout challenge">
 <div class="callout-square">
 <i class="callout-icon" data-feather="zap"></i>
@@ -460,10 +457,10 @@ to explore:</p></li>
 </ul></div>
 </div>
 </div>
-<p>Now you can create a markdown file, but how do you get it to the
-publisher? We already know that most of them will only take DOCX or PDF
-files. While out of scope of this lesson, there are many tutorials and
-open source software for converting Markdown into other formats that
+<p>Now you can create a Markdown file, but how do you get it to the
+publisher? Check which submission formats your chosen publisher accepts.
+While out of scope of this lesson, there are many tutorials and open
+source software for converting Markdown into other formats that
 publishers may accept:</p>
 <ul><li><a href="https://github.com/PoisotLab/manuscript-template" class="external-link">PoisotLab
 manuscript template</a></li>
@@ -475,13 +472,13 @@ authorship with Pandoc</a></li>
 Carpentries Markdown lesson</a></li>
 </ul></div>
 <div class="section level3">
-<h3 id="rmarkdown">RMarkdown<a class="anchor" aria-label="anchor" href="#rmarkdown"></a></h3>
-<p>RMarkdown is markdown that integrates with R to create the formats
+<h3 id="r-markdown">R Markdown<a class="anchor" aria-label="anchor" href="#r-markdown"></a></h3>
+<p>R Markdown is Markdown that integrates with R to create the formats
 required by a publisher. If you’re already using R in your work, this
 integration would be the best for keeping your project files together.
-Tutorials on using RMarkdown are available through data carpentry:</p>
-<ul><li><a href="https://datacarpentry.org/r-socialsci/instructor/06-rmarkdown.html" class="external-link">RMarkdown
-in Data Carpentry</a></li>
+Tutorials on using R Markdown are available through Data Carpentry:</p>
+<ul><li><a href="https://datacarpentry.org/r-socialsci/instructor/06-rmarkdown.html" class="external-link">R
+Markdown in Data Carpentry</a></li>
 </ul><p>And researchers have a tutorial on how to produce a manuscript for
 submission to Journal of Mass Spectrometry &amp; Advances in the
 Clinical Lab (JMSACL)</p>
@@ -491,7 +488,7 @@ submission to JMSACL</a></li>
 <div class="section level3">
 <h3 id="latex">LaTeX<a class="anchor" aria-label="anchor" href="#latex"></a></h3>
 <p>What’s different? Instructions to the ‘compiler’ on what each section
-should be, the .TEX file is not the product, the PDF that is produced
+should be, the .tex file is not the product, the PDF that is produced
 is. <a href="https://www.learnlatex.org/en/lesson-02" class="external-link">Lesson 2 of Learn
 LaTeX</a> explains how LaTeX works by combining multiple tools, rather
 than functioning as a single application. Unlike many computer programs,
@@ -506,9 +503,9 @@ those up into two things you actually need:</p>
 </div>
 <span class="callout-header">Challenge</span>
 <div id="getting-started-with-latex" class="callout-inner">
-<h3 class="callout-title">Getting Started with LaTex</h3>
+<h3 class="callout-title">Getting Started with LaTeX</h3>
 <div class="callout-content">
-<p>Let’s do this structure exercise together:<a href="https://www.learnlatex.org/en/lesson-04" class="external-link uri">https://www.learnlatex.org/en/lesson-04</a></p>
+<p>Let’s do this structure exercise together: <a href="https://www.learnlatex.org/en/lesson-04" class="external-link uri">https://www.learnlatex.org/en/lesson-04</a></p>
 </div>
 </div>
 </div>
@@ -521,9 +518,9 @@ Novice Typesetting (Carpentries Incubator)</a></li>
 &amp; 2)</a></li>
 </ul></div>
 </section><section><h2 class="section-heading" id="how-to-meet-submission-requirements">How to meet submission requirements<a class="anchor" aria-label="anchor" href="#how-to-meet-submission-requirements"></a></h2>
-<hr class="half-width"><p>If most publishers only accept proprietary formats like DOCX and PDF
-files, how do you use open source or alternative authoring tools to
-submit to publishers?</p>
+<hr class="half-width"><p>If a publisher asks for DOCX or PDF files, how can you use
+open-source or alternative authoring tools to prepare your
+submission?</p>
 <p>There are options:</p>
 <ol style="list-style-type: decimal"><li>
 <p>Most WYSIWYG editors allow export to DOCX or PDF.</p>
@@ -532,11 +529,10 @@ submit to publishers?</p>
 semantically rich.</li>
 </ul></li>
 <li><p>Depending on the language you use to author your document, you
-may be able to use open source programs like PANDOC to transform your
+may be able to use open source programs like Pandoc to transform your
 file into one of the required file formats.</p></li>
 <li>
-<p>Some publishers may accept open source formats like LaTeX or
-Markdown.</p>
+<p>Some publishers may accept LaTeX or Markdown source files.</p>
 <ol style="list-style-type: lower-alpha"><li>Many publishers will ask for your LaTeX files for final formatting
 if your article is accepted, but they will have their own requirements
 for the structure<br></li>
@@ -547,14 +543,61 @@ authoring platforms that use Markdown and LaTeX
 <a href="https://www.knowledgefutures.org/pubpub/" class="external-link">https://www.knowledgefutures.org/pubpub/</a><br></li>
 <li>Overleaf (see the note below)<br></li>
 </ol></li>
-<li>Some journals focused on publishing open source publications will
-only accept markdown submissions
+<li>Check the submission formats accepted by journals such as those
+listed below:
 <ol style="list-style-type: decimal"><li>
 <a href="https://www.theoj.org/" class="external-link">https://www.theoj.org/</a><br></li>
 <li><a href="https://programminghistorian.org/en/author-guidelines" class="external-link uri">https://programminghistorian.org/en/author-guidelines</a></li>
 </ol></li>
 </ol></li>
-</ol><div id="a-note-on-overleaf" class="callout">
+</ol><div id="choose-a-route" class="callout challenge">
+<div class="callout-square">
+<i class="callout-icon" data-feather="zap"></i>
+</div>
+<span class="callout-header">Challenge</span>
+<div id="choose-a-route" class="callout-inner">
+<h3 class="callout-title">Choose a Route</h3>
+<div class="callout-content">
+<p>A team of three is writing a paper. One member writes in R, one wants
+plain text with version history, and one prefers a word processor. The
+journal asks for a DOCX file.</p>
+<ol style="list-style-type: decimal"><li>Choose one authoring approach from this episode for the team, and
+say why it fits.</li>
+<li>Describe how the team would get from their draft to the DOCX file
+the journal asks for.</li>
+<li>Pick one Markdown manuscript template from the links in this
+episode. Say what the template gives the team.</li>
+<li>Name one thing the team should check with the journal before they
+start writing.</li>
+</ol></div>
+</div>
+</div>
+<div id="accordionSolution1" class="accordion challenge-accordion accordion-flush">
+<div class="accordion-item">
+<button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution1" aria-expanded="false" aria-controls="collapseSolution1">
+  <h4 class="accordion-header" id="headingSolution1"> Show me the solution </h4>
+</button>
+<div id="collapseSolution1" class="accordion-collapse collapse" aria-labelledby="headingSolution1" data-bs-parent="#accordionSolution1">
+<div class="accordion-body">
+<p>Answers will vary. Two reasonable routes:</p>
+<ul><li>
+<strong>R Markdown.</strong> The team already uses R, the files are
+plain text, and version history works. They knit the document to DOCX,
+or convert it with Pandoc.</li>
+<li>
+<strong>Markdown with Pandoc.</strong> The files are plain text,
+anyone can edit them, and Pandoc converts them to DOCX or PDF.</li>
+</ul><p>Any of the Markdown templates in the links above is an acceptable
+pick. Look for an answer that says what the template provides, such as a
+ready-made structure or a conversion setup.</p>
+<p>The team should check which submission formats the journal accepts,
+and whether it offers a template. If the journal accepts LaTeX or
+Markdown source files, the conversion step may not be needed.</p>
+</div>
+</div>
+</div>
+</div>
+<div id="a-note-on-overleaf" class="callout">
 <div class="callout-square">
 <i class="callout-icon" data-feather="bell"></i>
 </div>
@@ -573,6 +616,9 @@ supports.</p>
 </div>
 </div>
 </div>
+<p>Writing tools help a team prepare a manuscript. After the break, we
+will consider how to describe each person’s contribution and disclose
+relevant interests.</p>
 <div id="accordionInstructor1" class="accordion instructor-note accordion-flush">
 <div class="accordion-item">
 <button class="accordion-button instructor-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseInstructor1" aria-expanded="false" aria-controls="collapseInstructor1">
@@ -604,13 +650,13 @@ supports.</p>
 <h2 class="callout-header">Key Points</h2>
 <div class="callout-inner">
 <div class="callout-content">
-<ul><li>Word processors support collaboration but do not easily produce
-semantic, machine-readable documents. Markdown, RMarkdown, and LaTeX
-do.</li>
+<ul><li>Authoring tools differ in how they support collaboration, document
+structure, and submission formats. Check these features against your
+needs.</li>
 <li>Manuscript templates and tutorials exist for Markdown and
 LaTeX.</li>
-<li>Tools such as Pandoc, and the export options in editors, convert
-open formats to the DOCX or PDF files most publishers require.</li>
+<li>Tools such as Pandoc, and the export options in editors, can help
+prepare the DOCX or PDF files a publisher requests.</li>
 <li>Some journals and publishers accept Markdown or LaTeX directly, or
 provide their own online authoring platforms.</li>
 </ul></div>
