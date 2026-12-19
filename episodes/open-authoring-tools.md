@@ -16,7 +16,19 @@ exercises: 20
 - Understand what tools can convert open document formats to proprietary ones required by scholarly publications.
 :::
 
+In the previous episode you saw how an article moves through the scholarly publishing process, and that most publishers ask for DOCX or PDF files. This episode moves from that process to the tools you use to write the manuscript in the first place. It shows how those tools fit with open science values, and how to still meet a publisher's requirements.
+
 There are many collaborative authoring tools available today; DOC, DOCX, and PDF are the file formats most requested by scholarly publishers. The trouble with these formats is that they are not open source. So how do we work within the confines of the scholarly publishing landscape while still adhering to our open science values? By finding other ways to author manuscripts, of course! You can browse alternatives at <https://alternativeto.net/>.
+
+::::: callout
+
+## What does "open source" mean?
+
+Open source software is software whose source code anyone can read, use, change, and share under a license that permits it. The Open Source Initiative's [Open Source Definition](https://opensource.org/osd) lists the criteria, and begins: "Open source doesn't just mean access to the source code."
+
+Open source is not the same as open access. Open source describes software. Open access describes research articles and other outputs that are free to read, and often free to reuse. A tool can also be free of charge without being open source. Google Docs is an example.
+
+:::::
 
 ## Alternative authoring tools
 
@@ -133,10 +145,18 @@ open source programs like PANDOC to transform your file into one of the required
    b. Publishers are starting to use their own online collaborative authoring platforms that use Markdown and LaTeX   
       1. Authorea [https://authorservices.wiley.com/author-resources/Journal-Authors/Prepare/authorea.html](https://authorservices.wiley.com/author-resources/Journal-Authors/Prepare/authorea.html)  
       2. [https://www.knowledgefutures.org/pubpub/](https://www.knowledgefutures.org/pubpub/)   
-      3. Overleaf   
+      3. Overleaf (see the note below)   
    c. Some journals focused on publishing open source publications will only accept markdown submissions  
       1. [https://www.theoj.org/](https://www.theoj.org/)  
       2. https://programminghistorian.org/en/author-guidelines
+
+::::: callout
+
+## A note on Overleaf
+
+Overleaf is an online, collaborative LaTeX editor. Its status is easy to misread. The software behind it is released under an open source license (AGPLv3) and its code is [public on GitHub](https://github.com/overleaf/overleaf). The hosted service at overleaf.com is a commercial product that runs a proprietary version of that software. Using Overleaf means using a hosted service, which is a different thing from using open source software. Check which one you are using, and which one your institution supports.
+
+:::::
 
 ::: instructor
 
