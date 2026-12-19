@@ -229,8 +229,10 @@ After 10 minutes, each group will share 1 thing that they learned and 1 thing th
 
 :::: keypoints
 
-- Understand the institutional, funder, and publisher influences on publishing choices
-- Assess publication venues critically for openness and accessibility
-- Open science values can be embedded in authoring, publishing, and reviewing choices
+- Institutions, funders, and publishers each set requirements that shape where and how researchers publish.
+- A traditional workflow moves from peer review to edits to publication. An open science workflow adds preprints, community feedback, and open peer review.
+- Before you submit, check that the journal is credible, check your funder's and institution's requirements, and read the journal's editorial and access policies.
+- A journal's policies on access, fees, peer review, and links to other research outputs show how far it has adopted open science processes.
+- Agree early with your co-authors on how your work will be made available.
 
 :::::

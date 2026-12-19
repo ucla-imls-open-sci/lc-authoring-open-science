@@ -139,7 +139,8 @@ open source programs like PANDOC to transform your file into one of the required
       2. https://programminghistorian.org/en/author-guidelines
 
 ::: keypoints
-- Authors can use open source tools to write and produce manuscript submissions.
-- The open science community continues to develop workflows for submitting manuscripts to publishers that require proprietary formats.
-- Some journals do accept open source file formats during the initial submission or review stage.
+- Word processors support collaboration but do not easily produce semantic, machine-readable documents. Markdown, RMarkdown, and LaTeX do.
+- Manuscript templates and tutorials exist for Markdown and LaTeX.
+- Tools such as Pandoc, and the export options in editors, convert open formats to the DOCX or PDF files most publishers require.
+- Some journals and publishers accept Markdown or LaTeX directly, or provide their own online authoring platforms.
 :::

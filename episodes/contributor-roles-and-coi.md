@@ -119,8 +119,8 @@ Answers: F, T, T, T
 
 
 ::: keypoints
-- Authorship in open science includes more than writing; it encompasses many research roles.
-- The CRediT taxonomy provides a transparent way to attribute contributions.
-- Conflicts of interest can bias research and must be disclosed to maintain trust.
-- Open science encourages structured authorship and transparency in conflicts.
+- Authorship includes more than writing. Data curation, software, analysis, and other work are contributions too.
+- CRediT defines 14 contributor roles. You can assign them to each person on a project, and one person can hold several.
+- Journals set their own authorship rules, so check the journal's instructions to authors.
+- A conflict of interest can be real or perceived, financial or personal. Transparent disclosure is the main way to protect research integrity.
 :::
