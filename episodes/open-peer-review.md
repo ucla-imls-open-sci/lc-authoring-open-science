@@ -16,11 +16,13 @@ exercises: 15
 ::: objectives
 
 
-- Distinguish the three forms of open peer review: open identities, open reports, and open participation.
+- Distinguish the three features of open peer review covered here: open identities, open reports, and open participation.
 - Explain the benefits of OPR over traditional peer review.
 - Construct an argument for OPR when faced with common objections.
 
 :::
+
+The previous episode considered contribution credit and conflicts of interest in authorship. This episode turns to transparency in peer review: who reviews a manuscript, what becomes public, and how those choices affect the people involved.
 
 Open Peer Review (OPR) or open review is one way the Open Science principles of transparency, 
 collegiality and inclusivity have been made real. In OPR reviewers name, and/or their reports
@@ -75,7 +77,7 @@ Spectrum of Openness for Peer Review
 Read the following statements and determine whether they are True (T) or False (F). Briefly explain your reasoning.
 
 1. Current peer review practices can be open or closed on a spectrum.
-1. Open participation means that peer review occurs after publication.
+1. Open participation means that peer review occurs only after publication.
 1. An open report can include suggestions that the authors did not take.
 
 ::: solution
@@ -104,8 +106,8 @@ newer members of a discipline might not have a broad enough network to be asked 
 review for a given journal. A signed comment left on an article would be one way to gain 
 experience with reviewing while still new to a discipline. These public comments as reviews 
 also give people who are in orthogonal or even separate disciplines the ability to comment 
-and perhaps make the case for interdisciplinary studies and work in the future. While taking 
-the original discipline’s methods and traditions is imperative, opening up the review to 
+and perhaps make the case for interdisciplinary studies and work in the future. While taking account of
+the original discipline's methods and traditions is imperative, opening up the review to 
 different perspectives can bring a fresh take on a subject and ways to understand a research 
 question. 
 
@@ -181,13 +183,17 @@ improvement.
 
 ## Challenge: Positionality Reflection
 
-Based on your own background (e.g., gender, seniority, race), how might open review benefit or hinder your ability to publish? Reflect privately or share with a partner.
+Imagine an early-career researcher reviewing work by a senior researcher in their field. How might open review benefit or hinder them? You may instead reflect on your own experience, privately or with a partner. You do not need to disclose personal information.
 
+:::
+
+::: instructor
+Do not ask learners to disclose personal characteristics or experiences. Accept discussion of the hypothetical researcher. Ask which review feature creates the benefit or risk they identify, and which safeguard from this episode might address that risk. Learners may reach different conclusions if they explain their reasoning.
 :::
 
 ::: keypoints
 
-- Open peer review takes three forms: open identities, open reports, and open participation. Review practice sits on a spectrum from closed to open.
+- Open identities, open reports, and open participation are three features of open peer review covered in this episode. Review practice sits on a spectrum from closed to open.
 - Open review can give reviewers credit for unpaid work and make review more collegial and more inclusive.
 - Common objections are fewer review acceptances, power dynamics, and loss of anonymity. Clear editorial guidelines and optional signing respond to them.
 - Aim for equitable review: as open as possible, as closed as necessary to protect the people involved.
