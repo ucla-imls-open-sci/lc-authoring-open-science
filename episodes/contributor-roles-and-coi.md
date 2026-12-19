@@ -28,9 +28,9 @@ authorship.
 
 What does it mean to author a paper? Is it just writing, or does it include data curation, software development, and conceptualization? Open science emphasizes transparency and inclusivity, broadening the definition of authorship to include many kinds of contributions.
 
-Oxford Languages defines author as “a writer of a book, article, or report” and while this is 
-correct it is also extremely limiting and doesn’t take into account the reality of how research 
-outputs are constructed in the 21st century. Today research is done generally in a large team,
+The Oxford dictionary [entry for author](https://www.oed.com/dictionary/author_n) defines an 
+author as “a writer of a book, article, or report, or the originator of a plan or idea.” While this is 
+correct, it leaves out much of the work that goes into research outputs in the 21st century. Today research is done generally in a large team,
 and everyone should get credit for the work that they do. This means that authoring a paper can 
 include roles that did not exist 50 years ago. A broader definition that takes into account 
 current research practices is authorship is the work that goes into writing, editing and 
