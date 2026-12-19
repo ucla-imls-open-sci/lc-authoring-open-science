@@ -1,7 +1,7 @@
 ---
 title: "Open Authoring Tools"
 teaching: 30
-exercises: 20
+exercises: 25
 ---
 
 ::: questions
@@ -144,6 +144,32 @@ open source programs like Pandoc to transform your file into one of the required
    c. Check the submission formats accepted by journals such as those listed below:  
       1. [https://www.theoj.org/](https://www.theoj.org/)  
       2. https://programminghistorian.org/en/author-guidelines
+
+::::::: challenge
+
+## Choose a Route
+
+A team of three is writing a paper. One member writes in R, one wants plain text with version history, and one prefers a word processor. The journal asks for a DOCX file.
+
+1. Choose one authoring approach from this episode for the team, and say why it fits.
+2. Describe how the team would get from their draft to the DOCX file the journal asks for.
+3. Pick one Markdown manuscript template from the links in this episode. Say what the template gives the team.
+4. Name one thing the team should check with the journal before they start writing.
+
+::::: solution
+
+Answers will vary. Two reasonable routes:
+
+- **R Markdown.** The team already uses R, the files are plain text, and version history works. They knit the document to DOCX, or convert it with Pandoc.
+- **Markdown with Pandoc.** The files are plain text, anyone can edit them, and Pandoc converts them to DOCX or PDF.
+
+Any of the Markdown templates in the links above is an acceptable pick. Look for an answer that says what the template provides, such as a ready-made structure or a conversion setup.
+
+The team should check which submission formats the journal accepts, and whether it offers a template. If the journal accepts LaTeX or Markdown source files, the conversion step may not be needed.
+
+:::::
+
+:::::::
 
 ::::: callout
 

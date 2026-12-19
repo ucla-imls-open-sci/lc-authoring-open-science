@@ -17,14 +17,14 @@ This lesson builds upon work done by the Caltech Library in their Author Carpent
 
 ## Timing Guide
 
-Teaching and exercise time add up to about 205 minutes. With two 10-minute breaks, plan on about 3 hours 45 minutes, or split the lesson across two sessions.
+Teaching and exercise time add up to about 210 minutes. With two 10-minute breaks, plan on about 3 hours 50 minutes, or split the lesson across two sessions.
 
 | Episode | Teaching | Exercises | Running total (no breaks) | Break after |
 |---------|----------|-----------|---------------------------|-------------|
 | The Scholarly Publishing Process | 45 min | 30 min | 75 min | 10 minutes |
-| Open Authoring Tools | 30 min | 20 min | 125 min | 10 minutes |
-| Authorship and Conflict of Interest | 20 min | 20 min | 165 min | none |
-| Open Peer Review | 25 min | 15 min | 205 min | none |
+| Open Authoring Tools | 30 min | 25 min | 130 min | 10 minutes |
+| Authorship and Conflict of Interest | 20 min | 20 min | 170 min | none |
+| Open Peer Review | 25 min | 15 min | 210 min | none |
 
 If you are short on time:
 

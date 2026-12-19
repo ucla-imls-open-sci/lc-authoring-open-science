@@ -183,12 +183,18 @@ improvement.
 
 ## Challenge: Positionality Reflection
 
-Imagine an early-career researcher reviewing work by a senior researcher in their field. How might open review benefit or hinder them? You may instead reflect on your own experience, privately or with a partner. You do not need to disclose personal information.
+Imagine an early-career researcher reviewing work by a senior researcher in their field. A critic says: "Signed reviews make reviewers less candid."
+
+1. Name one benefit and one risk of open review for the early-career researcher.
+2. Which of the three features (open identities, open reports, open participation) creates each one?
+3. Respond to the critic. Use one safeguard from this episode, and say what the critic's concern still gets right.
+
+You may reflect privately or share with a partner. You do not need to disclose personal information.
 
 :::
 
 ::: instructor
-Do not ask learners to disclose personal characteristics or experiences. Accept discussion of the hypothetical researcher. Ask which review feature creates the benefit or risk they identify, and which safeguard from this episode might address that risk. Learners may reach different conclusions if they explain their reasoning.
+Do not ask learners to disclose personal characteristics or experiences. Accept discussion of the hypothetical researcher. Look for a benefit and a risk tied to a named feature, and a response to the critic that uses a safeguard from this episode, such as optional signing, clear editorial guidelines, or equitable review. A good answer also admits what the critic's concern gets right: signing can reduce candor when power differs. Learners may reach different conclusions if they explain their reasoning.
 :::
 
 ::: keypoints

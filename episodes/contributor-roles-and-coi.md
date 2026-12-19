@@ -127,7 +127,7 @@ For authors it can take the shape as an outside relationship (financial or other
 industry sponsor or a close-personal relationship with a peer-reviewer. 
 
 
-Transparent disclosure is key to maintaining research integrity.
+Transparent disclosure is key to maintaining research integrity. Journals set their own disclosure requirements, so read a journal's instructions to authors before you submit.
 
 :::: challenge
 
@@ -140,9 +140,15 @@ Mark each statement as True (T) or False (F):
 3. Authors should disclose close collaborations or personal relationships relevant to their work.  
 4. Journals often have different requirements for COI disclosure.  
 
+5. In one or two sentences, explain why an author should disclose a conflict of interest that they believe did not affect the work.
+
 :::: solution
 
-Answers: F, T, T, T
+1. F. Personal relationships count too, such as a close tie to a peer reviewer.
+2. T. A conflict can be real or perceived, and both can affect trust in the work.
+3. T. Close collaborations and personal relationships can create the same concerns as a financial tie.
+4. T. Journals set their own disclosure requirements, so read the instructions to authors.
+5. Sample answer: the author may not be the best judge of their own bias, and disclosure lets editors and readers decide whether the interest matters. An undisclosed conflict that comes to light later can damage trust in the work, even if it had no effect.
 
 :::::::
 ::::::::::::::
@@ -154,5 +160,5 @@ Contribution statements and disclosures help readers understand who did the work
 - Authorship includes more than writing. Data curation, software, analysis, and other work are contributions too.
 - CRediT defines 14 contributor roles. You can assign them to each person on a project, and one person can hold several.
 - Journals set their own authorship rules, so check the journal's instructions to authors.
-- A conflict of interest can be real or perceived, financial or personal. Transparent disclosure is the main way to protect research integrity.
+- A conflict of interest can be real or perceived, financial or personal. Transparent disclosure lets editors and readers judge whether an interest may have affected the work.
 :::
