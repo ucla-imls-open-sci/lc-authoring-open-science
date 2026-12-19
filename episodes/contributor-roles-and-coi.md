@@ -6,9 +6,9 @@ exercises: 20
 
 :::: objectives
 
-- Understand author and contributor roles.
+- Describe the 14 CRediT contributor roles and what each one covers.
 - Determine appropriate roles for given contributions.
-- Explain common conflicts of interest and how to mitigate them.
+- Identify real and perceived conflicts of interest and explain why authors disclose them.
 
 ::::
 
